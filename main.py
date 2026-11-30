@@ -1,3 +1,8 @@
 import streamlit as st
-st.title("My First Streamlit App")
-st.write("Hello! Creating a simple web application using Streamlit.")
+
+st.title("Interactive Streamlit App")
+
+name = st.text_input("Akshit:")
+
+if st.button("Submit"):
+  st.write(f"Hello, {name}! Welcome to Streamlit.")
